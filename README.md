@@ -80,10 +80,4 @@ numpy-practice-and-fundamentals/
 
 To understand NumPy fundamentals and develop practical skills in numerical computing, array manipulation, mathematical operations, and basic image processing using Python.
 
-## 👨‍💻 Author
-
-**Your Name**
-
----
-
 ⭐ If you find this repository useful, feel free to star it!
